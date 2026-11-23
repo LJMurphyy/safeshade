@@ -1,0 +1,5 @@
+# Real passwords, API key and phone numbers - never commit
+secrets.h
+
+# Mac junk
+.DS_Store
