@@ -1,7 +1,6 @@
 # SafeShade
 
 A personal safety alarm hidden inside a lipstick tube, built on an ESP32.
-Class project for DES 001, UC Davis, Fall 2026.
 
 ## What it does
 
